@@ -42,8 +42,6 @@ public class SecurityConfiguration {
                 .mvcMatchers(HttpMethod.PATCH, "/third_party/**").hasAnyRole("THIRD", "ADMIN")
                 .anyRequest().permitAll();
 
-        httpSecurity.csrf().disable();
-
         return httpSecurity.build();
     }
 
